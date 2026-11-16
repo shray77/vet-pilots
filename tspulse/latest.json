@@ -1,60 +1,56 @@
 {
   "service": "vet-pilots/tspulse",
-  "generated_at": "2026-11-09T14:14:14.123734+00:00",
+  "generated_at": "2026-11-16T13:56:01.708495+00:00",
   "model": "ibm-granite/granite-timeseries-tspulse-r1 @ main (1M params, CPU)",
   "week": {
     "window": [
-      "2026-11-03",
-      "2026-11-09"
+      "2026-11-07",
+      "2026-11-13"
     ],
     "verdict": "повышенный фон",
     "note": "Умеренный подъём активности вспышек относительно обычного уровня.",
-    "mean_score": 0.443,
-    "max_score": 0.496,
-    "percentile_mean": 85.4,
-    "percentile_max": 89.0,
+    "mean_score": 0.419,
+    "max_score": 0.469,
+    "percentile_mean": 85.5,
+    "percentile_max": 88.7,
     "threshold": 0.6,
     "days_over_threshold": 0
   },
   "week_diseases": {
-    "Бешенство": 17,
-    "Лейкоз КРС": 7,
-    "Бруцеллёз": 4,
-    "Трихинеллёз": 3,
-    "Лептоспироз": 1
+    "Бешенство": 26,
+    "Лейкоз КРС": 9,
+    "Бруцеллёз": 6,
+    "Трихинеллёз": 2,
+    "Прочее": 1
   },
   "recent_anomalies_90d": [
     {
       "date": "2026-08-16",
-      "score": 0.543,
+      "score": 0.514,
       "count": 0,
       "diseases": {}
     },
     {
-      "date": "2026-08-12",
-      "score": 0.541,
-      "count": 15,
+      "date": "2026-08-17",
+      "score": 0.503,
+      "count": 12,
       "diseases": {
-        "Бешенство": 7,
+        "Бешенство": 4,
         "Лейкоз КРС": 3,
-        "Бруцеллёз": 2
+        "Бруцеллёз": 1
       }
     },
     {
-      "date": "2026-08-13",
-      "score": 0.537,
-      "count": 5,
-      "diseases": {
-        "Лейкоз КРС": 2,
-        "Бруцеллёз": 1,
-        "Инфекционная анемия лошадей": 1
-      }
+      "date": "2026-08-18",
+      "score": 0.5,
+      "count": 0,
+      "diseases": {}
     }
   ],
   "all_time_top": [
     {
       "date": "2026-05-07",
-      "score": 0.937,
+      "score": 0.943,
       "count": 2,
       "diseases": {
         "Бруцеллёз": 1,
@@ -64,9 +60,9 @@
   ],
   "series": {
     "points": 2192,
-    "from": "2020-11-09",
-    "to": "2026-11-09",
-    "mean_daily": 1.26,
+    "from": "2020-11-13",
+    "to": "2026-11-13",
+    "mean_daily": 1.27,
     "max_daily": 24
   }
 }
